@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- Menandakan dokumen ini menggunakan standar HTML5 -->
+<html lang="id">
+
+<head>
+  <!-- Mengatur encoding karakter agar teks dan simbol tampil dengan benar -->
+  <meta charset="UTF-8">
+
+  <!-- Mengatur tampilan agar responsif di layar desktop maupun ponsel -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Judul halaman yang muncul pada tab browser -->
+  <title>Personal Portfolio - Sayyid Ahmad Risky</title>
+
+  <!-- Menghubungkan file CSS eksternal dengan path relatif -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Header dengan posisi sticky agar navbar tetap menempel di atas saat halaman digulir -->
+  <header class="navbar">
+    <nav class="navbar-container" aria-label="Navigasi Utama">
+      <!-- Nama / identitas singkat pada sisi kiri navbar dengan titik aksen -->
+      <a href="#home" class="nav-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Sayyid Ahmad Risky
+      </a>
+
+      <!-- Daftar menu navigasi menggunakan tautan anchor menuju ID bagian masing-masing -->
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#pesan" class="nav-link">Pesan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Konten utama halaman dibungkus dalam elemen semantik <main> -->
+  <main>
+    <!-- Bagian Home dengan id="home" agar cocok dengan tautan #home di navbar -->
+    <section id="home" class="home-section">
+      <div class="home-container">
+        <!-- Kolom kiri: informasi profil dan tombol navigasi -->
+        <div class="home-content">
+          <p class="home-greeting">Halo, saya</p>
+          <h1 class="home-name">Sayyid Ahmad Risky</h1>
+          <p class="home-role">Digital Business &amp; Marketing Specialist</p>
+
+          <!-- Baris keahlian utama dalam bentuk pill tag yang rapi -->
+          <ul class="home-tags" aria-label="Keahlian Utama">
+            <li>Digital Marketing</li>
+            <li>Strategi Manajemen</li>
+            <li>Analisis Pasar</li>
+            <li>Pengelolaan Data Digital</li>
+          </ul>
+
+          <p class="home-summary">
+            Mahasiswa D4 Bisnis Digital yang fokus merancang strategi pemasaran berbasis data,
+            riset pasar, dan pengelolaan operasional bisnis modern.
+          </p>
+
+          <!-- Tombol anchor menuju bagian About (#about) dan Contact (#contact) -->
+          <div class="home-actions">
+            <a href="#about" class="btn btn-primary">Tentang Saya</a>
+            <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <!-- Kolom kanan: foto profil dengan fallback placeholder jika gambar gagal dimuat -->
+        <div class="home-photo-wrapper">
+          <div class="home-photo-frame">
+            <img id="profile-photo" src="assets/images/profile.jpg" alt="Foto profil Sayyid Ahmad Risky"
+              class="home-photo">
+            <!-- Placeholder pengganti jika gambar belum tersedia atau tidak terbaca -->
+            <div id="photo-fallback" class="home-photo-fallback" aria-hidden="true">
+              <span class="fallback-initials">SAR</span>
+              <span class="fallback-text">Foto Profil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian About dengan id="about" agar cocok dengan tautan #about di navbar -->
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <h2 class="section-title">About</h2>
+        <p class="section-subtitle">
+          Latar belakang pendidikan, pengalaman lapangan, dan arah pengembangan karier di bidang bisnis digital.
+        </p>
+
+        <!-- Grid 2 kolom agar kartu terlihat simetris di layar besar -->
+        <div class="about-grid">
+          <!-- Biografi singkat menggunakan elemen paragraf -->
+          <article class="about-block">
+            <h3>Biografi Singkat</h3>
+            <p>
+              Mahasiswa D4 Bisnis Digital yang mendalami strategi manajemen, digital marketing,
+              riset pasar, hingga pengelolaan data digital dalam perusahaan dan bisnis rintisan.
+            </p>
+          </article>
+
+          <!-- Minat dan tujuan menggunakan elemen paragraf -->
+          <article class="about-block">
+            <h3>Minat &amp; Tujuan</h3>
+            <p>
+              Mengembangkan strategi pemasaran digital berbasis data dan manajemen bisnis modern.
+            </p>
+          </article>
+
+          <!-- Riwayat pendidikan menggunakan daftar terurut (<ol>) -->
+          <article class="about-block">
+            <h3>Riwayat Pendidikan</h3>
+            <ol class="about-list">
+              <li>
+                <strong>Politeknik Negeri Banjarmasin</strong> — D4 Bisnis Digital (Sekarang)
+              </li>
+              <li>
+                <strong>SMAS PGRI 2 Banjarbaru</strong> (2022 - 2025)
+              </li>
+            </ol>
+          </article>
+
+          <!-- Pengalaman menggunakan daftar terurut (<ol>) -->
+          <article class="about-block">
+            <h3>Pengalaman</h3>
+            <ol class="about-list">
+              <li>
+                <strong>Bisnis Ikan Marinasi </strong> - Manajemen dashboard &amp; strategi penjualan
+                serta analisis pelanggan.
+              </li>
+              <li>
+                <strong>Tim Marketing Vendor Yearbook Digital Livro Visuale</strong> - Sosialisasi produk,
+                riset pasar, dan strategi marketing.
+              </li>
+              <li>
+                <strong>Magang Program Byon Telkomsel</strong> - Penjualan lapangan, pembuatan konten
+                marketing digital, dan sosialisasi by.U.
+              </li>
+              <li>
+                <strong>Bisnis Street Kopi</strong> - Manajemen keuangan harian, strategi marketing, dan
+                operasional penjualan.
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Skills dengan id="skills" agar cocok dengan tautan #skills di navbar -->
+    <section id="skills" class="skills-section">
+      <div class="skills-container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">
+          Daftar kemampuan utama yang dikembangkan melalui perkuliahan, proyek bisnis, dan pengalaman magang.
+        </p>
+
+        <!-- Grid CSS sederhana berisi 6 kartu keahlian tanpa library ikon eksternal -->
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">01</span>
+            <h3 class="skill-title">Digital Marketing</h3>
+            <p class="skill-desc">
+              Berpengalaman membuat konten pemasaran digital dan kampanye sosialisasi produk
+              (Magang Telkomsel &amp; Livro Visuale).
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">02</span>
+            <h3 class="skill-title">Riset Pasar &amp; Analisis Kompetitor</h3>
+            <p class="skill-desc">
+              Menganalisis perilaku pelanggan serta memetakan kompetitor untuk menentukan strategi penjualan.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">03</span>
+            <h3 class="skill-title">Manajemen Operasional &amp; Penjualan</h3>
+            <p class="skill-desc">
+              Mengelola dashboard penjualan, keuangan harian, dan operasional lapangan
+              (Bisnis Ikan Marinasi &amp; Street Kopi).
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">04</span>
+            <h3 class="skill-title">Komunikasi &amp; Sosialisasi</h3>
+            <p class="skill-desc">
+              Terbiasa melakukan presentasi penawaran produk secara langsung kepada pelanggan dan mitra.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">05</span>
+            <h3 class="skill-title">Manajemen Waktu &amp; Kerja Tim</h3>
+            <p class="skill-desc">
+              Mampu berkoordinasi dalam tim pemasaran serta menyelesaikan target operasional tepat waktu.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number" aria-hidden="true">06</span>
+            <h3 class="skill-title">Berpikir Kritis &amp; Penyelesaian Masalah</h3>
+            <p class="skill-desc">
+              Mengevaluasi kendala penjualan dan menyusun solusi strategi yang adaptif.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Contact dengan id="contact" agar cocok dengan tautan #contact di navbar -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">
+          Terbuka untuk diskusi kerja sama bisnis digital, proyek pemasaran, dan peluang magang.
+        </p>
+
+        <div class="contact-grid">
+          <!-- Kartu informasi kontak utama -->
+          <article class="contact-card">
+            <h3>Informasi Kontak</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Nama</span>
+                <span class="contact-value">Sayyid Ahmad Risky</span>
+              </li>
+              <li>
+                <span class="contact-label">Telepon / WhatsApp</span>
+                <!-- Tautan telepon langsung (tel:) dan tautan chat WhatsApp (wa.me) -->
+                <div class="contact-phone-actions">
+                  <a href="tel:083844757697" class="contact-link">083844757697</a>
+                  <a href="https://wa.me/6283844757697" target="_blank" rel="noopener noreferrer"
+                    class="contact-wa-btn">
+                    Chat WhatsApp
+                  </a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <!-- Tautan mailto membuka aplikasi email default pengguna -->
+                <a href="mailto:riskisayyid112@gmail.com" class="contact-link">
+                  riskisayyid112@gmail.com
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">Lokasi</span>
+                <!-- Lokasi umum saja demi menjaga privasi -->
+                <span class="contact-value">Banjarbaru, Kalimantan Selatan</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Kartu tautan media sosial (ganti placeholder URL dengan tautan profil asli Anda) -->
+          <article class="contact-card">
+            <h3>Media Sosial</h3>
+            <p class="contact-note">
+              Terhubung melalui platform media sosial berikut (terbuka di tab baru):
+            </p>
+            <div class="social-links">
+              <!-- Ganti "username-anda" dengan username profil asli masing-masing -->
+              <a href="https://www.instagram.com/riskya.r97/?utm_source=chatgpt.com/" target="_blank"
+                rel="noopener noreferrer" class="social-btn">
+                Instagram
+              </a>
+              <a href="https://www.linkedin.com/in/username-anda/" target="_blank" rel="noopener noreferrer"
+                class="social-btn">
+                LinkedIn
+              </a>
+              <a href="https://www.tiktok.com/@username-anda" target="_blank" rel="noopener noreferrer"
+                class="social-btn">
+                TikTok
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Pesan dengan id="pesan" agar cocok dengan tautan #pesan di navbar -->
+    <section id="pesan" class="pesan-section">
+      <div class="pesan-container">
+        <h2 class="section-title">Pesan</h2>
+        <p class="section-subtitle">
+          Isi formulir berikut untuk menyusun pesan dan langsung membukanya di WhatsApp.
+        </p>
+
+        <!-- novalidate agar validasi ditangani secara konsisten oleh JavaScript di js/script.js -->
+        <form id="message-form" class="pesan-form" novalidate>
+          <div class="form-group">
+            <label for="sender-name">Nama Pengirim</label>
+            <input type="text" id="sender-name" name="senderName" placeholder="Masukkan nama Anda" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message-subject">Judul Pesan</label>
+            <input type="text" id="message-subject" name="messageSubject"
+              placeholder="Contoh: Kerja Sama Bisnis Digital" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message-body">Isi Pesan</label>
+            <textarea id="message-body" name="messageBody" rows="5" placeholder="Tuliskan pesan Anda di sini..."
+              required></textarea>
+          </div>
+
+          <!-- Area notifikasi validasi atau status pengiriman formulir -->
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-submit">Kirim</button>
+
+          <!-- Catatan penting mengenai cara kerja pengiriman pesan melalui WhatsApp -->
+          <p class="form-note">
+            Catatan: Pesan baru benar-benar terkirim setelah pengunjung menekan tombol kirim di aplikasi WhatsApp.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Menghubungkan file JavaScript eksternal di akhir body agar HTML dimuat lebih dulu -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
