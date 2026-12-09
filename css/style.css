@@ -28,6 +28,30 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Saat Lenis aktif, matikan scroll-behavior bawaan agar tidak bentrok dengan smooth scroll Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+/* Pembungkus kata untuk animasi judul per kata tanpa merusak tinggi baris atau huruf berekor */
+.word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.word-item {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
 body {
   font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
   line-height: 1.65;
@@ -330,6 +354,13 @@ section[id] {
   border-radius: 16px;
   padding: 28px;
   box-shadow: 0 4px 16px rgba(24, 24, 27, 0.03);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-block:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-rose);
+  box-shadow: 0 12px 28px rgba(190, 24, 93, 0.08);
 }
 
 .about-block h3 {
@@ -451,6 +482,13 @@ section[id] {
   border-radius: 16px;
   padding: 28px;
   box-shadow: 0 4px 16px rgba(24, 24, 27, 0.03);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-rose);
+  box-shadow: 0 12px 28px rgba(190, 24, 93, 0.08);
 }
 
 .contact-card h3 {
